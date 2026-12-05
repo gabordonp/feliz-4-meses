@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feliz 4 meses, Angela</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tierno y juguetón, como una carta escrita a mano.
+   IDEA: un álbum de recortes en papel kraft café, con flores prensadas y polaroids pegadas con cinta.
+   PICTURE: pila de polaroids de ellos dos, flores dibujadas y olas de sirena.
+   COLOUR and TYPE: café (su color) dominante, rosa de flores de apoyo, turquesa de mar como acento; Caveat a mano + Nunito.
+   LAYOUT: sobre de entrada, portada con contador, historia, galería, favoritos, carta, planes, lluvia de flores. */
+:root{color-scheme:light dark;--bg:light-dark(#efe2d0,#21160f);--paper:light-dark(#fbf5ec,#33241a);--ink:light-dark(#3b2418,#f3e6d6);--soft:light-dark(#7a5a46,#cdb39c);--cafe:#6b4330;--cafe2:light-dark(#8a5a3c,#b98563);--rosa:#e8879a;--rosa2:#f5b8c4;--mar:#3aa6a0;--tape:light-dark(#e9cfa6cc,#a8865fcc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(light-dark(#0000000a,#ffffff08) 1px,transparent 1px);background-size:6px 6px}
+h1,h2,.hand{font-family:Caveat,cursive;font-weight:700;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(38px,6vw,52px);color:var(--cafe2);text-align:center;margin-bottom:8px}
+.sub{text-align:center;color:var(--soft);margin:0 auto 32px;max-width:560px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--mar);outline-offset:3px}
+.btn{min-height:48px;padding:10px 26px;border:0;border-radius:999px;background:var(--cafe);color:#fbf5ec;font-weight:800;box-shadow:0 4px 0 #3b2418;transition:transform .15s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #3b2418}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="flor" viewBox="-50 -50 100 100">
+      <g fill="currentColor">
+        <ellipse cx="0" cy="-24" rx="16" ry="24"/><ellipse cx="0" cy="-24" rx="16" ry="24" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-24" rx="16" ry="24" transform="rotate(144)"/><ellipse cx="0" cy="-24" rx="16" ry="24" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-24" rx="16" ry="24" transform="rotate(288)"/>
+      </g>
+      <g fill="#fff" opacity=".35"><ellipse cx="-4" cy="-30" rx="5" ry="10"/></g>
+      <circle r="12" fill="#f4c35a"/><circle r="12" fill="none" stroke="#c98b2b" stroke-width="3"/>
+    </symbol>
+    <symbol id="hojita" viewBox="0 0 40 20"><path d="M0 10 Q20 -6 40 10 Q20 26 0 10Z" fill="#7d9a5b"/><path d="M2 10 H36" stroke="#5c7a40" stroke-width="1.5"/></symbol>
+    <symbol id="cola" viewBox="0 0 140 180">
+      <path d="M36 44 C30 20 50 8 68 10 C90 12 102 30 96 52 C102 72 96 92 104 108 C90 104 84 92 82 80 L50 80 C46 94 38 102 26 104 C36 88 32 66 36 44Z" fill="#8a3b2a"/>
+      <path d="M62 92 C60 118 66 138 84 148 C96 154 106 150 112 140" fill="none" stroke="#2f8f8a" stroke-width="28" stroke-linecap="round"/>
+      <path d="M56 108 Q62 114 68 108 M57 122 Q63 128 69 122 M66 135 Q72 141 78 135 M82 144 Q88 149 94 143 M96 146 Q101 149 105 144" fill="none" stroke="#7fd3cc" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M109 136 C116 124 132 120 138 126 C130 132 126 140 122 146 C130 150 136 160 132 168 C122 162 114 154 108 148Z" fill="#3aa6a0"/>
+      <path d="M50 66 C48 80 46 92 48 100 L76 100 C78 90 76 78 72 66Z" fill="#f3c9a8"/>
+      <circle cx="54" cy="80" r="6.5" fill="#e8879a"/><circle cx="68" cy="80" r="6.5" fill="#e8879a"/>
+      <path d="M50 70 C40 80 38 92 44 98" fill="none" stroke="#f3c9a8" stroke-width="7" stroke-linecap="round"/>
+      <path d="M72 70 C84 76 88 86 84 94" fill="none" stroke="#f3c9a8" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="64" cy="42" r="22" fill="#f3c9a8"/>
+      <path d="M40 40 C40 18 60 12 74 16 C88 20 92 34 88 44 C80 34 70 30 58 30 C50 32 44 36 40 40Z" fill="#8a3b2a"/>
+      <path d="M54 46 Q57 50 60 46 M68 46 Q71 50 74 46" fill="none" stroke="#3b2418" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="51" cy="52" r="3.5" fill="#f2a0ad"/><circle cx="77" cy="52" r="3.5" fill="#f2a0ad"/>
+      <path d="M60 56 Q64 60 68 56" fill="none" stroke="#b5485c" stroke-width="2" stroke-linecap="round"/>
+      <use href="#flor" x="76" y="14" width="18" height="18" style="color:#f5b8c4"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Sobre de entrada -->
+<style>
+#sobre{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:var(--bg);transition:opacity .8s,visibility .8s;padding:20px}
+#sobre.fuera{opacity:0;visibility:hidden}
+.env{position:relative;width:min(340px,86vw);aspect-ratio:3/2;background:#b98563;border-radius:10px;box-shadow:0 18px 40px #3b241840;border:0;padding:0;perspective:800px}
+.env::after{content:"";position:absolute;inset:0;border-radius:10px;background:linear-gradient(to top right,#a7724f 50%,transparent 50%) left/50% 100% no-repeat,linear-gradient(to top left,#a7724f 50%,transparent 50%) right/50% 100% no-repeat}
+.flap{position:absolute;left:0;right:0;top:0;height:60%;background:#8a5a3c;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s;z-index:2;border-radius:10px 10px 0 0}
+.env.abierto .flap{transform:rotateX(180deg)}
+.sello{position:absolute;left:50%;top:60%;width:70px;height:70px;translate:-50% -50%;z-index:3;color:var(--rosa);filter:drop-shadow(0 3px 2px #0003);transition:opacity .3s}
+.env.abierto .sello{opacity:0}
+.para{position:absolute;bottom:-64px;left:0;right:0;text-align:center;font-family:Caveat,cursive;font-size:34px;color:var(--cafe2)}
+.toca{margin-top:84px;color:var(--soft);font-size:15px;text-align:center;animation:lat 1.6s infinite}
+@keyframes lat{50%{opacity:.4}}
+</style>
+<div id="sobre" role="dialog" aria-label="Sobre sorpresa">
+  <div>
+    <button class="env" id="envBtn" aria-label="Abrir el sobre">
+      <span class="flap"></span>
+      <svg class="sello"><use href="#flor"/></svg>
+      <span class="para">Para Angela</span>
+    </button>
+    <p class="toca">feliz 4 meses · toca el sobre</p>
+  </div>
+</div>
+
+<!-- Portada -->
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center;max-width:1100px;margin:0 auto;min-height:92vh;padding-block:40px}
+.hero h1{font-size:clamp(56px,9vw,96px);color:var(--cafe2)}
+.hero h1 span{color:var(--rosa)}
+.hero .kick{font-family:Caveat,cursive;font-size:30px;color:var(--soft);margin:0 0 4px}
+.cont{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:26px 0 10px;max-width:440px}
+.cont div{background:var(--paper);border-radius:14px;padding:12px 4px;text-align:center;box-shadow:0 3px 0 light-dark(#d9c3a8,#1a110b)}
+.cont b{display:block;font-size:clamp(26px,4vw,34px);font-weight:800;color:var(--cafe2);font-variant-numeric:tabular-nums;line-height:1.1}
+.cont small{font-size:13px;color:var(--soft)}
+.desde{color:var(--soft);font-size:15px;margin:0}
+.pila{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center}
+.pol{position:absolute;background:#fffdf8;padding:10px 10px 30px;box-shadow:0 10px 26px #3b241835;border-radius:3px;width:62%}
+.pol img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:2px}
+.pol p{position:absolute;bottom:6px;left:0;right:0;margin:0;text-align:center;font-family:Caveat,cursive;font-size:24px;color:#3b2418}
+.pol::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:26px;translate:-50%;background:var(--tape);rotate:-3deg}
+.pila .p1{left:0;top:8%;rotate:-9deg}.pila .p2{right:0;top:0;rotate:7deg}.pila .p3{left:20%;top:30%;rotate:-2deg;z-index:2}
+.pila .fl{position:absolute;color:var(--rosa);z-index:3}
+.pila .fl.a{width:20%;right:6%;bottom:6%;animation:gira 14s linear infinite}
+.pila .fl.b{width:14%;left:2%;bottom:16%;color:var(--rosa2)}
+.pila .hj{position:absolute;width:16%;right:18%;bottom:2%;rotate:-25deg;z-index:2}
+@keyframes gira{to{rotate:360deg}}
+.bajar{display:block;margin:26px 0 0;text-decoration:none}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr);min-height:auto;text-align:center}.cont{margin-inline:auto}.pila{max-width:380px;order:-1}}
+</style>
+<header class="band" style="padding-top:20px;overflow-x:clip">
+  <div class="hero">
+    <div>
+      <p class="kick">Feliz 4 meses, mi amor</p>
+      <h1>Angela <span>&amp;</span> Gabriel</h1>
+      <div class="cont" aria-live="off">
+        <div><b id="cD">0</b><small>días</small></div>
+        <div><b id="cH">0</b><small>horas</small></div>
+        <div><b id="cM">0</b><small>minutos</small></div>
+        <div><b id="cS">0</b><small>segundos</small></div>
+      </div>
+      <p class="desde"><b id="meses" style="color:var(--cafe2)">4 meses</b> juntos, desde el 3 de agosto de 2026</p>
+      <a href="#historia" class="btn bajar" style="display:inline-grid;place-items:center">Ver nuestras fotos</a>
+    </div>
+    <div class="pila" aria-hidden="true">
+      <div class="pol p1"><img src="img/f4.jpg" alt=""></div>
+      <div class="pol p2"><img src="img/f6.jpg" alt=""></div>
+      <div class="pol p3"><img src="img/f2.jpg" alt=""></div>
+      <svg class="fl a"><use href="#flor"/></svg><svg class="fl b"><use href="#flor"/></svg><svg class="hj"><use href="#hojita"/></svg>
+    </div>
+  </div>
+</header>
+
+<!-- Galería -->
+<style>
+.gal{background:var(--cafe);color:#fbf5ec}
+.gal h2{color:#f5dcc0}.gal .sub{color:#e6cdb3}
+.carr{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 8vw 34px;scrollbar-width:none}
+.carr::-webkit-scrollbar{display:none}
+.carr figure{flex:0 0 min(300px,72vw);scroll-snap-align:center;margin:0;background:#fffdf8;padding:12px 12px 36px;border-radius:3px;position:relative;box-shadow:0 12px 24px #0004;cursor:zoom-in}
+.carr figure:nth-child(odd){rotate:-2.5deg}.carr figure:nth-child(even){rotate:2deg}
+.carr img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.carr figcaption{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-family:Caveat,cursive;font-size:26px;color:#3b2418}
+.flechas{display:flex;justify-content:center;gap:14px}
+.flechas button{width:52px;height:52px;border-radius:50%;border:2px solid #f5dcc0;background:transparent;color:#f5dcc0;font-size:22px}
+#lb{position:fixed;inset:0;z-index:40;background:#1a0f09ee;display:none;place-items:center;padding:20px;cursor:zoom-out}
+#lb.on{display:grid}
+#lb img{max-width:100%;max-height:88vh;border-radius:6px;box-shadow:0 20px 50px #000a}
+</style>
+<section class="band gal" id="historia">
+  <h2>Nuestras fotos</h2>
+  <p class="sub">Desliza (y toca una para verla en grande).</p>
+  <div class="carr" id="carr"></div>
+  <div class="flechas"><button id="prev" aria-label="Foto anterior">&#8592;</button><button id="next" aria-label="Foto siguiente">&#8594;</button></div>
+</section>
+<div id="lb" role="dialog" aria-label="Foto en grande"><img alt=""></div>
+
+<!-- Favoritos -->
+<style>
+.favs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:18px;max-width:1000px;margin:0 auto}
+.fav{background:var(--paper);border-radius:18px;padding:22px 18px;text-align:center;box-shadow:0 4px 0 light-dark(#d9c3a8,#1a110b);position:relative;overflow:hidden}
+.fav svg{width:46px;height:46px;color:var(--rosa);display:block;margin:0 auto 8px}
+.fav:nth-child(3n+2) svg{color:var(--mar)}.fav:nth-child(3n) svg{color:var(--cafe2)}
+.fav b{font-family:Caveat,cursive;font-size:28px;display:block;line-height:1.1;color:var(--cafe2)}
+.fav span{font-size:15px;color:var(--soft)}
+.razon{max-width:520px;margin:34px auto 0;text-align:center}
+.razon p{font-family:Caveat,cursive;font-size:clamp(28px,5vw,34px);line-height:1.2;color:var(--cafe2);min-height:2.5em;margin:0 0 14px;display:grid;place-items:center;transition:opacity .3s}
+@media(max-width:420px){.fav{padding:18px 10px}.fav b{font-size:24px}}
+</style>
+<section class="band">
+  <h2>Mis cosas favoritas</h2>
+  <p class="sub">Todas tienen algo en común: tú.</p>
+  <div class="favs" id="favs"></div>
+  <div class="razon"><p id="razon">¿Quieres saber por qué te amo?</p><button class="btn" id="btnRazon">Dame una razón</button></div>
+</section>
+
+<!-- Planes -->
+<style>
+.planes{position:relative;background:linear-gradient(light-dark(#bfe6e1,#12322f),light-dark(#8fd0c8,#0d2624));overflow:hidden}
+.planes h2{color:light-dark(#1f5f5b,#bfe6e1)}.planes .sub{color:light-dark(#2f6f6a,#9cc9c3)}
+.ola{display:block;width:100%;height:60px;margin-bottom:-1px}
+.lista{max-width:560px;margin:0 auto;padding:0;list-style:none;position:relative;z-index:1}
+.lista label{display:flex;gap:14px;align-items:center;background:light-dark(#ffffffcc,#ffffff14);border-radius:14px;padding:12px 16px;margin-bottom:10px;min-height:52px;cursor:pointer}
+.lista input{width:24px;height:24px;accent-color:var(--cafe);flex:none}
+.lista input:checked+span{text-decoration:line-through;text-decoration-color:var(--rosa);text-decoration-thickness:2px}
+.burb{position:absolute;bottom:-40px;border-radius:50%;border:2px solid #ffffff99;animation:sube linear infinite}
+@keyframes sube{to{translate:0 -110vh}}
+.cola{position:absolute;width:180px;height:231px;right:5vw;bottom:16px}
+@media(max-width:700px){.cola{width:92px;height:118px;right:2px;bottom:4px}.lista{padding-bottom:90px}}
+</style>
+<svg class="ola" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C150 0 300 70 450 36 C600 2 750 66 900 34 C1050 4 1150 44 1200 30 V60 H0Z" fill="light-dark(#bfe6e1,#12322f)" style="fill:var(--mar);opacity:.35"/></svg>
+<section class="band planes" id="planes">
+  <h2>Te quiero en todos mis planes</h2>
+  <p class="sub">Algunos para empezar. Ve marcando los que cumplamos.</p>
+  <ul class="lista" id="lista"></ul>
+  <svg class="cola" aria-hidden="true"><use href="#cola"/></svg>
+</section>
+
+<!-- Carta -->
+<style>
+.carta-zona{max-width:680px;margin:0 auto;text-align:center}
+.hoja{background:var(--paper);background-image:repeating-linear-gradient(transparent 0 33px,light-dark(#e3d2bd,#4a3627) 33px 34px);border-radius:6px;padding:34px clamp(20px,5vw,48px) 30px;text-align:left;box-shadow:0 14px 30px #3b241830;position:relative;font-family:Caveat,cursive;font-size:clamp(23px,3.4vw,27px);line-height:34px;color:var(--ink);max-height:0;overflow:hidden;opacity:0;transition:max-height 1.4s ease,opacity .8s,margin .8s;margin-top:0}
+.hoja.on{max-height:1600px;opacity:1;margin-top:26px}
+.hoja p{margin:0 0 34px}
+.hoja .firma{text-align:right;margin:0}
+.hoja .fl{position:absolute;width:64px;right:-14px;top:-18px;color:var(--rosa);rotate:18deg}
+</style>
+<section class="band" id="carta" style="background:light-dark(#e6d3bd,#2a1c14)">
+  <div class="carta-zona">
+    <h2>Una carta para ti</h2>
+    <p class="sub">Escrita por mí, para que la leas con calma.</p>
+    <button class="btn" id="abrirCarta">Abrir la carta</button>
+    <div class="hoja" id="hoja" aria-live="polite">
+      <svg class="fl" aria-hidden="true"><use href="#flor"/></svg>
+      <p>Angela:</p>
+      <p>Llevo rato pensando cómo empezar esto, y creo que lo más honesto es decirte gracias. Gracias por estos cuatro meses, por reírte conmigo y por dejarme quererte.</p>
+      <p>Antes mis días eran normales. Ahora tienen algo que esperar: verte, escribirte, escuchar tu voz antes de dormir. No sé bien cómo lo hiciste, pero te metiste en todo lo que hago y no quiero que salgas de ahí.</p>
+      <p>No te puedo prometer que todo va a ser perfecto. Sí te prometo que voy a seguir eligiéndote, en los días buenos y en los pesados, y que voy a cuidar lo que tenemos.</p>
+      <p>Lo que venga, lo quiero vivir contigo.</p>
+      <p class="firma">Te amo. Feliz 4 meses.<br>Gabriel</p>
+    </div>
+  </div>
+</section>
+
+<!-- Final -->
+<style>
+.final{text-align:center;padding-block:70px 50px}
+.final .hand{font-size:clamp(44px,8vw,72px);color:var(--cafe2)}
+.final p{color:var(--soft)}
+.caer{position:fixed;top:-60px;z-index:30;pointer-events:none;animation:cae linear forwards}
+@keyframes cae{to{translate:var(--dx) 112vh;rotate:var(--r)}}
+footer{text-align:center;font-size:14px;color:var(--soft);padding:0 16px 30px}
+</style>
+<section class="band final">
+  <p class="hand">Te amo, Angela</p>
+  <p>Y esto apenas empieza.</p>
+  <button class="btn" id="lluvia" style="margin-top:14px">Lluvia de flores</button>
+</section>
+<footer>Hecho con amor por Gabriel</footer>
+
+<script>
+{
+const inicio=new Date(2026,7,3,17,0,0);
+const fotos=[["img/f2.jpg","esa sonrisa"],["img/f5.jpg","tú y el sol"],["img/f6.jpg","modo payasos"],["img/f7.jpg","besito robado"],["img/f4.jpg","lo mejor de mi día"],["img/f3.jpg","modo serios"],["img/f1.jpg","empapados y felices"]];
+const favs=[["Platicar contigo","de lo que sea, a la hora que sea"],["Estar contigo","aunque no hagamos nada"],["Ver pelis contigo","la peli es lo de menos"],["Dormir en llamada","así te siento cerca"],["Estar en Discord","lo que más paz me da"],["Todo lo demás","mientras sea contigo"]];
+const planes=["Más picnics (con más comida)","Volver al cine y esta vez sí ver la película","Maratón de Bob Esponja","Una partida juntos en Roblox","Volver al malecón, esta vez con paraguas","La revancha de UNO","Celebrar el año juntos","Muchos meses más"];
+
+document.getElementById('carr').innerHTML=fotos.map(f=>`<figure><img src="${f[0]}" alt="${f[1]}" loading="lazy"></figure>`).join('');
+document.getElementById('favs').innerHTML=favs.map(f=>`<div class="fav rev"><svg><use href="#flor"/></svg><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+document.getElementById('lista').innerHTML=planes.map(p=>`<li><label><input type="checkbox"><span>${p}</span></label></li>`).join('');
+
+// contador
+const $=id=>document.getElementById(id);
+const tick=()=>{let s=Math.max(0,Math.floor((Date.now()-inicio)/1000));$('cD').textContent=Math.floor(s/86400);$('cH').textContent=Math.floor(s%86400/3600);$('cM').textContent=Math.floor(s%3600/60);$('cS').textContent=s%60};
+tick();setInterval(tick,1000);
+{const h=new Date();let m=(h.getFullYear()-2026)*12+h.getMonth()-7;if(h.getDate()<3||(h.getDate()===3&&h.getHours()<17))m--;const d=Math.floor((h-new Date(2026,7+m,3,17))/864e5);$('meses').textContent=m+(m===1?' mes':' meses')+(d>0?` y ${d} ${d===1?'día':'días'}`:'');}
+const razones=["Porque primero fuiste mi mejor amiga.","Porque contigo hasta empaparse en el malecón es bonito.","Porque dormir en llamada contigo se siente como tenerte al lado.","Porque estar contigo en Discord me da paz.","Porque cualquier plan es mejor si vas tú.","Porque ya conoces a mi familia y yo a la tuya.","Porque eres la mujer de mi vida.","Porque supe desde el principio que ibas a ser importante."];
+let ri=-1;$('btnRazon').addEventListener('click',()=>{let n;do{n=Math.floor(Math.random()*razones.length)}while(n===ri);ri=n;const p=$('razon');p.style.opacity=0;setTimeout(()=>{p.textContent=razones[n];p.style.opacity=1},250);$('btnRazon').textContent='Otra razón'});
+
+// sobre
+$('envBtn').addEventListener('click',()=>{$('envBtn').classList.add('abierto');setTimeout(()=>{$('sobre').classList.add('fuera');lluvia(28)},700)});
+
+// aparecer al hacer scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('si');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+
+// galería
+const carr=$('carr');
+const mover=d=>carr.scrollBy({left:d*carr.querySelector('figure').offsetWidth,behavior:'smooth'});
+$('prev').addEventListener('click',()=>mover(-1));$('next').addEventListener('click',()=>mover(1));
+const lb=$('lb'),lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const im=e.target.closest('.carr figure');if(!im)return;const src=(im.tagName==='IMG'?im:im.querySelector('img'));lbi.src=src.src;lbi.alt=src.alt;lb.classList.add('on')});
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight')mover(1);if(e.key==='ArrowLeft')mover(-1)});
+
+// carta
+$('abrirCarta').addEventListener('click',()=>{const on=$('hoja').classList.toggle('on');$('abrirCarta').textContent=on?'Guardar la carta':'Abrir la carta';if(on)lluvia(16)});
+
+// burbujas de mar
+const pl=$('planes');
+for(let i=0;i<14;i++){const b=document.createElement('span');b.className='burb';const z=8+Math.random()*22;b.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}%;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;pl.appendChild(b)}
+
+// lluvia de flores
+const colores=['#e8879a','#f5b8c4','#b98563','#3aa6a0','#f2a65a'];
+function lluvia(n){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;for(let i=0;i<n;i++){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.innerHTML='<use href="#flor"/>';s.setAttribute('class','caer');const z=18+Math.random()*28;s.style.cssText=`width:${z}px;height:${z}px;left:${Math.random()*100}vw;color:${colores[i%colores.length]};animation-duration:${4+Math.random()*4}s;animation-delay:${Math.random()*1.5}s;--dx:${(Math.random()-.5)*160}px;--r:${Math.random()*720-360}deg`;document.body.appendChild(s);setTimeout(()=>s.remove(),10000)}}
+$('lluvia').addEventListener('click',()=>lluvia(40));
+}
+</script>
+</body>
+</html>
